@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Appointment - Premium Barber Shop</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">
+                <i class="fas fa-cut"></i> Premium Barber Shop
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link btn btn-warning ms-2" href="admin.html">Admin</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Booking Section -->
+    <section class="booking-section py-5 bg-light">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="card shadow-lg border-0 rounded-4">
+                        <div class="card-header bg-primary text-white text-center py-4 rounded-top">
+                            <h2 class="mb-0"><i class="fas fa-calendar-check"></i> Book Your Appointment</h2>
+                            <p class="mb-0 mt-2">Schedule your visit to our barber shop</p>
+                        </div>
+                        <div class="card-body p-5">
+                            <form id="bookingForm">
+                                <!-- Name -->
+                                <div class="mb-4">
+                                    <label for="customerName" class="form-label fw-bold">Full Name</label>
+                                    <input type="text" class="form-control form-control-lg" id="customerName" placeholder="Enter your full name" required>
+                                    <small class="text-danger" id="nameError"></small>
+                                </div>
+
+                                <!-- Email -->
+                                <div class="mb-4">
+                                    <label for="customerEmail" class="form-label fw-bold">Email Address</label>
+                                    <input type="email" class="form-control form-control-lg" id="customerEmail" placeholder="your@email.com" required>
+                                    <small class="text-danger" id="emailError"></small>
+                                </div>
+
+                                <!-- Phone -->
+                                <div class="mb-4">
+                                    <label for="customerPhone" class="form-label fw-bold">Phone Number</label>
+                                    <input type="tel" class="form-control form-control-lg" id="customerPhone" placeholder="03001234567" required>
+                                    <small class="text-danger" id="phoneError"></small>
+                                </div>
+
+                                <!-- Service Selection -->
+                                <div class="mb-4">
+                                    <label for="service" class="form-label fw-bold">Select Service</label>
+                                    <select class="form-select form-select-lg" id="service" required>
+                                        <option value="">Choose a service...</option>
+                                        <option value="Hair Cut - Rs. 300">Hair Cut - Rs. 300</option>
+                                        <option value="Shave & Facial - Rs. 250">Shave & Facial - Rs. 250</option>
+                                        <option value="Hair Color - Rs. 500">Hair Color - Rs. 500</option>
+                                        <option value="Hair Spa - Rs. 400">Hair Spa - Rs. 400</option>
+                                        <option value="Beard Trim - Rs. 200">Beard Trim - Rs. 200</option>
+                                        <option value="Kids Cut - Rs. 200">Kids Cut - Rs. 200</option>
+                                    </select>
+                                </div>
+
+                                <!-- Date Selection -->
+                                <div class="mb-4">
+                                    <label for="appointmentDate" class="form-label fw-bold">Select Date</label>
+                                    <input type="date" class="form-control form-control-lg" id="appointmentDate" required>
+                                    <small class="text-muted">Select today or a future date</small>
+                                </div>
+
+                                <!-- Time Selection -->
+                                <div class="mb-4">
+                                    <label for="appointmentTime" class="form-label fw-bold">Select Time</label>
+                                    <select class="form-select form-select-lg" id="appointmentTime" required>
+                                        <option value="">Choose a time slot...</option>
+                                        <option value="10:00 AM">10:00 AM</option>
+                                        <option value="10:30 AM">10:30 AM</option>
+                                        <option value="11:00 AM">11:00 AM</option>
+                                        <option value="11:30 AM">11:30 AM</option>
+                                        <option value="12:00 PM">12:00 PM</option>
+                                        <option value="12:30 PM">12:30 PM</option>
+                                        <option value="1:00 PM">1:00 PM</option>
+                                        <option value="1:30 PM">1:30 PM</option>
+                                        <option value="2:00 PM">2:00 PM</option>
+                                        <option value="2:30 PM">2:30 PM</option>
+                                        <option value="3:00 PM">3:00 PM</option>
+                                        <option value="3:30 PM">3:30 PM</option>
+                                        <option value="4:00 PM">4:00 PM</option>
+                                        <option value="4:30 PM">4:30 PM</option>
+                                        <option value="5:00 PM">5:00 PM</option>
+                                        <option value="5:30 PM">5:30 PM</option>
+                                        <option value="6:00 PM">6:00 PM</option>
+                                        <option value="6:30 PM">6:30 PM</option>
+                                        <option value="7:00 PM">7:00 PM</option>
+                                    </select>
+                                </div>
+
+                                <!-- Special Request -->
+                                <div class="mb-4">
+                                    <label for="specialRequest" class="form-label fw-bold">Special Request (Optional)</label>
+                                    <textarea class="form-control form-control-lg" id="specialRequest" rows="3" placeholder="Any special instructions or requirements..."></textarea>
+                                </div>
+
+                                <!-- Submit Button -->
+                                <div class="d-grid gap-2 mb-3">
+                                    <button type="submit" class="btn btn-primary btn-lg">
+                                        <i class="fas fa-check-circle"></i> Book Appointment
+                                    </button>
+                                </div>
+                                <div class="text-center">
+                                    <a href="index.html" class="btn btn-secondary btn-sm">
+                                        <i class="fas fa-arrow-left"></i> Back to Home
+                                    </a>
+                                </div>
+                            </form>
+
+                            <!-- Success Message -->
+                            <div class="alert alert-success d-none" id="successMessage" role="alert">
+                                <i class="fas fa-check-circle"></i> <strong>Booking Successful!</strong> Your appointment has been submitted. The shop owner will approve your booking soon.
+                            </div>
+
+                            <!-- Error Message -->
+                            <div class="alert alert-danger d-none" id="errorMessage" role="alert">
+                                <i class="fas fa-exclamation-circle"></i> <strong>Error!</strong> <span id="errorText"></span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Recent Bookings Info -->
+                    <div class="card mt-4 border-0 shadow-sm">
+                        <div class="card-body p-4">
+                            <h5 class="fw-bold mb-3"><i class="fas fa-info-circle text-info"></i> Booking Information</h5>
+                            <ul class="list-unstyled">
+                                <li class="mb-2"><i class="fas fa-check text-success"></i> Submit your booking request</li>
+                                <li class="mb-2"><i class="fas fa-check text-success"></i> Shop owner will review and approve</li>
+                                <li class="mb-2"><i class="fas fa-check text-success"></i> You will see confirmation in your booking history</li>
+                                <li class="mb-2"><i class="fas fa-check text-success"></i> Arrive 5 minutes before your scheduled time</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-4 text-center">
+        <div class="container">
+            <p>&copy; 2026 Premium Barber Shop. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

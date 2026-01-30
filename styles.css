@@ -1,0 +1,484 @@
+/* General Styles */
+:root {
+    --primary-color: #0d6efd;
+    --secondary-color: #6c757d;
+    --success-color: #198754;
+    --danger-color: #dc3545;
+    --warning-color: #ffc107;
+    --info-color: #0dcaf0;
+    --dark-color: #212529;
+    --light-color: #f8f9fa;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(135deg, #FF6B35 0%, #F7931E 50%, #FF1493 100%);
+    min-height: 500px;
+    display: flex;
+    align-items: center;
+    color: white;
+}
+
+.hero-section h1 {
+    font-weight: 700;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.hero-section p {
+    font-weight: 300;
+    font-size: 1.3rem;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+/* Service Cards */
+.service-card {
+    background: white;
+    border: none;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    border-radius: 15px !important;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+}
+
+.service-card h4 {
+    font-weight: 600;
+    color: #333;
+    margin: 15px 0 10px;
+}
+
+.service-card p {
+    color: #666;
+    font-size: 0.95rem;
+}
+
+.service-card .badge {
+    font-size: 0.9rem;
+    padding: 8px 12px;
+    font-weight: 600;
+}
+
+/* Services Section */
+.services {
+    padding: 80px 0;
+}
+
+.services h2 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* About Section */
+.about {
+    padding: 80px 0;
+    background: white;
+}
+
+.about h2 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.about ul li {
+    font-size: 1.1rem;
+    padding: 8px 0;
+    color: #555;
+}
+
+/* Hours Section */
+.hours {
+    padding: 60px 0;
+}
+
+.hours h2 {
+    color: #333;
+}
+
+.hours h5 {
+    color: #333;
+}
+
+.hours p {
+    font-size: 1.05rem;
+    color: #666;
+}
+
+/* Contact Section */
+.contact {
+    padding: 60px 0;
+    background: white;
+}
+
+.contact h2 {
+    color: #333;
+}
+
+.contact i {
+    font-size: 2.5rem;
+    margin-bottom: 15px;
+}
+
+.contact h5 {
+    color: #333;
+    font-weight: 600;
+}
+
+.contact p {
+    color: #666;
+    font-size: 1.05rem;
+}
+
+/* Booking Section */
+.booking-section {
+    min-height: 100vh;
+    padding-top: 60px;
+    padding-bottom: 60px;
+}
+
+.booking-section .card {
+    overflow: hidden;
+    border-radius: 20px !important;
+}
+
+.booking-section .card-header {
+    background: linear-gradient(135deg, #FF6B35 0%, #F7931E 50%, #FF1493 100%) !important;
+}
+
+.booking-section .form-control,
+.booking-section .form-select {
+    border-radius: 10px;
+    border: 2px solid #e9ecef;
+    padding: 12px 15px;
+    font-size: 1rem;
+    transition: all 0.3s ease;
+}
+
+.booking-section .form-control:focus,
+.booking-section .form-select:focus {
+    border-color: #FF6B35;
+    box-shadow: 0 0 0 0.2rem rgba(255, 107, 53, 0.25);
+}
+
+.booking-section .form-label {
+    color: #333;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.booking-section .btn-primary {
+    background: linear-gradient(135deg, #FF6B35 0%, #FF1493 100%);
+    border: none;
+    padding: 12px 30px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+    border-radius: 10px;
+}
+
+.booking-section .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(255, 107, 53, 0.5);
+}
+
+.booking-section .alert {
+    border-radius: 10px;
+    border: none;
+    padding: 15px 20px;
+    font-weight: 500;
+}
+
+/* Admin Section */
+.admin-section {
+    padding-top: 60px;
+}
+
+.admin-section h1 {
+    color: #333;
+    font-weight: 700;
+}
+
+.admin-section .bg-white {
+    border-radius: 15px;
+    transition: all 0.3s ease;
+}
+
+/* Stat Cards */
+.stat-card {
+    border-radius: 15px !important;
+    transition: all 0.3s ease;
+    border: none;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+.stat-card h5 {
+    color: #666;
+    font-weight: 600;
+    font-size: 0.95rem;
+}
+
+.stat-card .h4 {
+    font-weight: 700;
+}
+
+/* Tables */
+.table {
+    color: #555;
+    font-weight: 500;
+}
+
+.table thead {
+    border-top: 2px solid #e9ecef;
+    border-bottom: 2px solid #e9ecef;
+}
+
+.table thead th {
+    color: #666;
+    font-weight: 600;
+    padding: 15px;
+    text-transform: uppercase;
+    font-size: 0.85rem;
+    letter-spacing: 0.5px;
+}
+
+.table tbody tr {
+    border-bottom: 1px solid #e9ecef;
+    transition: all 0.2s ease;
+}
+
+.table tbody tr:hover {
+    background-color: #f8f9fa;
+}
+
+.table tbody td {
+    padding: 15px;
+    vertical-align: middle;
+}
+
+.table .badge {
+    padding: 6px 12px;
+    font-weight: 600;
+    border-radius: 20px;
+}
+
+/* Tabs */
+.nav-tabs {
+    border: none;
+    gap: 0;
+}
+
+.nav-tabs .nav-link {
+    color: #666;
+    border: none;
+    border-radius: 0;
+    background-color: transparent;
+    position: relative;
+}
+
+.nav-tabs .nav-link:hover {
+    color: #333;
+    background-color: #f8f9fa;
+}
+
+.nav-tabs .nav-link.active {
+    color: white;
+    background: linear-gradient(135deg, #FF6B35 0%, #FF1493 100%);
+    border-color: transparent;
+}
+
+/* Buttons */
+.btn {
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+    border: none;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+.btn-primary {
+    background: linear-gradient(135deg, #FF6B35 0%, #FF1493 100%);
+}
+
+.btn-success {
+    background-color: #198754;
+}
+
+.btn-danger {
+    background-color: #dc3545;
+}
+
+.btn-warning {
+    background-color: #ffc107;
+    color: #333;
+}
+
+.btn-secondary {
+    background-color: #6c757d;
+}
+
+/* Modal */
+.modal-header {
+    background: linear-gradient(135deg, #FF6B35 0%, #FF1493 100%) !important;
+    border: none;
+}
+
+.modal-body {
+    padding: 30px;
+}
+
+.modal-body p {
+    margin-bottom: 12px;
+    color: #555;
+}
+
+.modal-body strong {
+    color: #333;
+    font-weight: 600;
+}
+
+/* Footer */
+footer {
+    background-color: #212529 !important;
+    color: white;
+    padding: 30px 0;
+    margin-top: 60px;
+}
+
+footer p {
+    margin-bottom: 0;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero-section {
+        min-height: 400px;
+    }
+
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+
+    .hero-section p {
+        font-size: 1rem;
+    }
+
+    .service-card {
+        margin-bottom: 20px;
+    }
+
+    .booking-section .card {
+        border-radius: 15px !important;
+    }
+
+    .nav-tabs {
+        flex-wrap: wrap;
+    }
+
+    .nav-tabs .nav-link {
+        padding: 12px !important;
+        font-size: 0.9rem;
+    }
+
+    .table {
+        font-size: 0.9rem;
+    }
+
+    .table thead th {
+        padding: 10px 8px;
+    }
+
+    .table tbody td {
+        padding: 10px 8px;
+    }
+
+    .btn-sm {
+        padding: 5px 10px;
+        font-size: 0.8rem;
+    }
+
+    .stat-card {
+        margin-bottom: 15px;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-section h1 {
+        font-size: 1.5rem;
+    }
+
+    .container {
+        padding: 0 15px;
+    }
+
+    .booking-section .card-body {
+        padding: 20px !important;
+    }
+
+    .admin-section .row {
+        margin-bottom: 20px;
+    }
+
+    .table {
+        font-size: 0.8rem;
+    }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 10px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #FF6B35;
+    border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #FF1493;
+}
+
+/* Animations */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.card {
+    animation: fadeIn 0.5s ease;
+}
+
+.service-card {
+    animation: fadeIn 0.5s ease;
+}
